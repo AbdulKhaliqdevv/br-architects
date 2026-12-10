@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://br-architects-teal.vercel.app/sitemap.xml
+Sitemap: https://br-architects-ak.vercel.app/sitemap.xml
