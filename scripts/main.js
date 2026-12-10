@@ -235,7 +235,8 @@ function applyRule(el) {
   const value = el.value.trim();
   let bad = el.required && !value;
   if (value && el.type === "email") bad = !EMAIL_RE.test(value);
-  if (value && el.type === "tel") bad = !/^\d{7,15}$/.test(value.replace(/[\s()+.-]/g, ""));
+  if (value && el.type === "tel") bad = !/^\+?\d{7,15}$/.test(value);
+  if (value && el.name === "name") bad = !/\p{L}/u.test(value); // a name needs at least one letter
   el.setCustomValidity(bad ? "Invalid" : "");
 }
 
@@ -265,6 +266,8 @@ function clearMarks() {
 
 form.addEventListener("input", (e) => {
   const el = e.target;
+  // Phone accepts digits only, with an optional leading "+".
+  if (el.type === "tel") el.value = el.value.replace(/[^\d+]/g, "").replace(/(?!^)\+/g, "");
   const alreadyMarked = el.classList.contains("is-invalid") || el.classList.contains("is-valid");
   if (alreadyMarked || (el === captchaInput && el.value.length === 5)) mark(el);
   updateButton();

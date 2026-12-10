@@ -140,7 +140,7 @@
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" /></noscript>
-    <link rel="stylesheet" href="styles/style.css?v=20261210i" />
+    <link rel="stylesheet" href="styles/style.css?v=20261210j" />
     <link rel="preload" as="image" href="assets/images/architect.webp" fetchpriority="high" />
   </head>
   <body>
@@ -489,27 +489,27 @@
                 <div class="row g-3">
                   <div class="col-md-6">
                     <label for="f-name" class="form-label">Name</label>
-                    <input id="f-name" name="name" type="text" class="form-control" placeholder="Your name" required autocomplete="name" />
+                    <input id="f-name" name="name" type="text" class="form-control" placeholder="Your name" required autocomplete="name" maxlength="60" />
                     <div class="invalid-feedback">Please enter your name.</div>
                   </div>
                   <div class="col-md-6">
                     <label for="f-email" class="form-label">Email</label>
-                    <input id="f-email" name="email" type="email" class="form-control" placeholder="you@example.com" required autocomplete="email" />
+                    <input id="f-email" name="email" type="email" class="form-control" placeholder="you@example.com" required autocomplete="email" inputmode="email" maxlength="100" />
                     <div class="invalid-feedback">Please enter a valid email.</div>
                   </div>
                   <div class="col-md-6">
                     <label for="f-phone" class="form-label">Phone</label>
-                    <input id="f-phone" name="phone" type="tel" class="form-control" placeholder="+92 300 1234567" required autocomplete="tel" inputmode="tel" />
+                    <input id="f-phone" name="phone" type="tel" class="form-control" placeholder="+923001234567" required autocomplete="tel" inputmode="tel" maxlength="16" pattern="\+?[0-9]{7,15}" />
                     <div class="invalid-feedback">Please enter a valid phone number.</div>
                   </div>
                   <div class="col-md-6">
                     <label for="f-subject" class="form-label">Subject</label>
-                    <input id="f-subject" name="subject" type="text" class="form-control" placeholder="How can we help?" required />
+                    <input id="f-subject" name="subject" type="text" class="form-control" placeholder="How can we help?" required maxlength="120" />
                     <div class="invalid-feedback">Please enter a subject.</div>
                   </div>
                   <div class="col-12">
                     <label for="f-message" class="form-label">Message</label>
-                    <textarea id="f-message" name="message" rows="5" class="form-control" placeholder="Tell us about your project" required></textarea>
+                    <textarea id="f-message" name="message" rows="5" class="form-control" placeholder="Tell us about your project" required maxlength="2000"></textarea>
                     <div class="invalid-feedback">Please write a message.</div>
                   </div>
                   <div class="col-12">
@@ -622,6 +622,6 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script src="scripts/main.js?v=20261210i" defer></script>
+    <script src="scripts/main.js?v=20261210j" defer></script>
   </body>
 </html>
