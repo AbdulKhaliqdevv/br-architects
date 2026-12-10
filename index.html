@@ -140,7 +140,7 @@
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" /></noscript>
-    <link rel="stylesheet" href="styles/style.css?v=20261210h" />
+    <link rel="stylesheet" href="styles/style.css?v=20261210i" />
     <link rel="preload" as="image" href="assets/images/architect.webp" fetchpriority="high" />
   </head>
   <body>
@@ -497,7 +497,12 @@
                     <input id="f-email" name="email" type="email" class="form-control" placeholder="you@example.com" required autocomplete="email" />
                     <div class="invalid-feedback">Please enter a valid email.</div>
                   </div>
-                  <div class="col-12">
+                  <div class="col-md-6">
+                    <label for="f-phone" class="form-label">Phone <span class="text-muted fw-normal">(optional)</span></label>
+                    <input id="f-phone" name="phone" type="tel" class="form-control" placeholder="+92 300 1234567" autocomplete="tel" inputmode="tel" />
+                    <div class="invalid-feedback">Please enter a valid phone number.</div>
+                  </div>
+                  <div class="col-md-6">
                     <label for="f-subject" class="form-label">Subject</label>
                     <input id="f-subject" name="subject" type="text" class="form-control" placeholder="How can we help?" required />
                     <div class="invalid-feedback">Please enter a subject.</div>
@@ -617,6 +622,6 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script src="scripts/main.js?v=20261210h" defer></script>
+    <script src="scripts/main.js?v=20261210i" defer></script>
   </body>
 </html>

@@ -302,6 +302,7 @@ form.addEventListener("submit", async (e) => {
         subject: data.subject,
         name: data.name,
         email: data.email,
+        phone: data.phone,
         message: data.message,
       }),
     });
