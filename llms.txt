@@ -1,0 +1,17 @@
+# BR Architects
+
+> Demo website of an architecture and interior design studio, built by Abdulkhaliq.dev. The studio is fictional: its projects, numbers and testimonials are sample content.
+
+The site is a single page. Contact details on it belong to the developer.
+
+## Page sections
+
+- [About](https://br-architects.vercel.app/#about): the studio and how it approaches design
+- [Services](https://br-architects.vercel.app/#services): residential design, commercial architecture, interior design, renovation and remodel, 3D visualisation, project management
+- [Projects](https://br-architects.vercel.app/#projects): sample residential, commercial and renovation projects
+- [Process](https://br-architects.vercel.app/#process): consultation, concept design, development, construction
+- [Contact](https://br-architects.vercel.app/#contact): contact form, phone, WhatsApp and email
+
+## Developer
+
+- [Abdulkhaliq.dev on GitHub](https://github.com/AbdulKhaliqdevv)

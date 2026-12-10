@@ -1,0 +1,15 @@
+# Claude Code files stay out of the repo
+CLAUDE.md
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+.env
+.env.*
+
+# Private notes (kept locally, not in the repo)
+GUIDE.md
+assets/images/CREDITS.md
