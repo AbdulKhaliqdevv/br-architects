@@ -144,7 +144,7 @@ function openProject(card) {
   $("#pm-img").src = img.src;
   $("#pm-img").alt = img.alt;
   $("#pm-title").textContent = card.dataset.title;
-  $("#pm-meta").innerHTML = card.dataset.meta;
+  $("#pm-meta").textContent = card.dataset.meta; // plain text: the HTML entities in data-meta are already decoded
   $("#pm-desc").textContent = card.dataset.desc;
   modal.show();
 }
@@ -182,8 +182,11 @@ let captchaCode = "";
 let sending = false;
 
 function showStatus(type, msg) {
-  statusBox.innerHTML = `<div class="alert alert-${type}" role="alert"></div>`;
-  statusBox.firstChild.textContent = msg;
+  const box = document.createElement("div");
+  box.className = `alert alert-${type}`;
+  box.setAttribute("role", "alert");
+  box.textContent = msg;
+  statusBox.replaceChildren(box);
 }
 
 function setLoading(on) {
@@ -283,7 +286,7 @@ $("#captcha-new").addEventListener("click", () => {
 
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
-  statusBox.innerHTML = "";
+  statusBox.replaceChildren();
   fields.forEach((el) => (el.value = el.value.trim())); // a field with only spaces counts as empty
   applyRules();
   if (!checkCaptcha() && captchaInput.value) newCaptcha("That code did not match. Type the new one.");
